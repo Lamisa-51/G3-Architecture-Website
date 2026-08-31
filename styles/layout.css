@@ -112,6 +112,55 @@ main>section {
   max-width: 300px;
 }
 
+#border {
+  border-left: 5px solid #FF900E;
+  padding-left: 20px;
+  margin-bottom: 24px;
+
+}
+
+#feature-description {
+  margin-bottom: 30px;
+}
+
+.feature-card {
+  padding: 30px;
+  box-shadow: 0px 4px 30px 0px rgba(0, 0, 0, 0.06);
+  margin-bottom: 20px;
+  border-radius: 8px;
+
+}
+
+.feature-card .des-title {
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.Features-you-will-love {
+  gap: 130px;
+}
+
+#experienc-badge {
+  padding: 45px 42px;
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-top: -100px;
+  margin-left: -100px;
+}
+
+#experience-years {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.f-img img {
+  width: 100%;
+}
+
+
+
 
 .facts-container {
   display: grid;
@@ -162,11 +211,20 @@ main>section {
 
 }
 
+footer {
+  background-color: #FFF4E7;
+  color: #424242;
+  text-align: center;
+  padding: 38px;
+  margin: 216px;
+}
+
 @media screen and (max-width: 768px) {
 
   .navbar,
   .navbar-links,
-  .team-content {
+  .team-content,
+  .Features-you-will-love {
     flex-direction: column;
   }
 
@@ -180,15 +238,23 @@ main>section {
   }
 
   .feature-content,
-  .Sponspors-content,.fact-description {
+  .Sponspors-content,
+  .fact-description {
     padding: 20px;
     max-width: 300px;
   }
 
-  .Sponspors-companies,.facts-container {
+  .Sponspors-companies,
+  .facts-container {
     justify-items: center;
     align-items: center;
 
   }
+
+  #experienc-badge {
+    margin-top: 20px;
+    margin-left: 20px;
+  }
+
 
 }
